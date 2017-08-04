@@ -21,8 +21,9 @@ EOF
 ```
 
 - Install docker:
+```curl -s https://get.docker.com/ | bash```
 
-- Install bluehorizon: `curl -s https://get.docker.com/ | bash`
+- Install bluehorizon: 
 
 ```
 apt update
