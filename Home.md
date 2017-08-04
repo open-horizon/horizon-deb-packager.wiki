@@ -4,7 +4,6 @@ To install the bluehorizon deb package on a system running debian or ubuntu:
 
 - `wget -qO - http://pkg.bluehorizon.network/bluehorizon.network-public.key | sudo apt-key add -`
 - For RPi stable:
-
 ```
 cat <<EOF > /etc/apt/sources.list.d/bluehorizon.list
 deb [arch=armhf] http://pkg.bluehorizon.network/linux/raspbian jessie main
